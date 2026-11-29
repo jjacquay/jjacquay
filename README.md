@@ -47,7 +47,7 @@ Each project documents its sources, methods and limitations, and says what its d
 - Shows matched Complete Streets countermeasures and their costs, and prepares a one-page brief for the body that can act.
 - Built from state and federal crash records; it says on every screen that it is not an engineering study.
 
-### [Bluffline Framework Plan & Design Guidelines](https://jjacquay.github.io/bluffline/)
+### [Bluffline Framework Plan & Design Guidelines](https://thebluffline.vercel.app/)
 
 *Planning framework · review draft, not adopted*
 
