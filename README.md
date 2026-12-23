@@ -31,7 +31,7 @@ Each project documents its sources, methods and limitations, and says what its d
 - The answer is mixed: compact metro regions live longer, but within metros the neighborhood association is small and disappears once residents' characteristics are taken into account.
 - Successor: the [American Social Habitat Atlas](https://social-habitat.vercel.app) profiles physical form, institutions, economy, relationships and civic life tract by tract, without a composite score.
 
-### [Panhandle Heat Burden](https://heat-burdened.vercel.app)
+### [Heat Triage: Florida Panhandle](https://heat-burdened.vercel.app)
 
 *Research tool and planning map*
 
